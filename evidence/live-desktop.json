@@ -1,0 +1,62 @@
+{
+  "checkedAtLocal": "2026-12-22T23:10:37.040519+08:00",
+  "source": "live desktop host served page (127.0.0.1:56433) via authenticated token from auto-restart log; token not stored",
+  "page": {
+    "title": "DeepSeek Harness",
+    "url": "http://127.0.0.1:56433/",
+    "version": "0.1.1",
+    "guard": true,
+    "internals": true,
+    "dockCount": 1,
+    "actionCount": 2,
+    "quickCount": 1,
+    "spacerCount": 0,
+    "gap": 6,
+    "continueRect": {
+      "left": 520.09375,
+      "right": 581.453125,
+      "top": 464.140625,
+      "bottom": 492.140625,
+      "width": 61.359375,
+      "height": 28
+    },
+    "quickRect": {
+      "left": 587.453125,
+      "right": 723.484375,
+      "top": 464.140625,
+      "bottom": 492.140625,
+      "width": 136.03125,
+      "height": 28
+    },
+    "composer": "",
+    "review": null,
+    "bodyHasLabels": {
+      "polish": true,
+      "continue": true,
+      "quick": true
+    }
+  },
+  "errors": [],
+  "restart": {
+    "hostPid": 60476,
+    "bootId": "77afc3e9-1d27-4528-a348-f33110150a02",
+    "requestId": "req-294d0148-823a-4b42-81b1-5f451e7adae8",
+    "requestStatus": "completed",
+    "heartbeatActiveCount": 1,
+    "registry": {
+      "id": "res-183ff30e-1a7a-4da6-a5bb-2205890f2d27",
+      "status": "resumed",
+      "resumedAt": 1797951997186,
+      "error": null
+    }
+  },
+  "verification": {
+    "liveHostPageVersion": "0.1.1",
+    "liveHostPageGuard": true,
+    "dockGapPx": 6,
+    "spacerCount": 0,
+    "cuaWindowScreenshot": "not captured: WINDOW_CHANGED (window size changed during capture)",
+    "cuaAccessibilityTree": "only window chrome exposed; renderer DOM not in tree",
+    "liveTurnInteraction": "not counted: a mid-turn continuation probe was cancelled because the host model stream waited while this assistant turn was still running; live page was left with composer=\"\" and review=null (verified read-only afterwards)"
+  }
+}

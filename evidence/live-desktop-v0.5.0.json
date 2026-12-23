@@ -1,0 +1,85 @@
+{
+  "checkedAtLocal": "2026-12-23T21:45:00.738022+08:00",
+  "source": "live desktop host page served at http://127.0.0.1:54846/ (authenticated via token from auto-restart log; token not stored)",
+  "page": {
+    "version": "0.5.0",
+    "guard": true,
+    "dockCount": 1,
+    "dock": {
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "top": 714.9
+    },
+    "card": {
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "top": 756.9
+    },
+    "cardClass": "GRgSLq_card",
+    "spacerCount": 0,
+    "gap": 118,
+    "composer": "",
+    "review": null,
+    "matchesCard": true
+  },
+  "restart": {
+    "hostPid": 132256,
+    "bootId": "d627e7e7-1f94-42a9-955f-62cfe1811383",
+    "requestId": "req-9a9d3afa-4486-4836-8ee5-cedf16ab17d9",
+    "requestStatus": "completed",
+    "registry": {
+      "id": "res-1eb8523d-bd7a-49a3-8e97-aad86c868fa8",
+      "status": "resumed",
+      "resumedAt": 1798033487717,
+      "error": null
+    }
+  },
+  "toolbarGaps": {
+    "continueRect": {
+      "left": 393.40625,
+      "right": 454.765625,
+      "top": 730,
+      "bottom": 758
+    },
+    "webRect": {
+      "left": 460.765625,
+      "right": 566.765625,
+      "top": 730,
+      "bottom": 758
+    },
+    "quickRect": {
+      "left": 572.765625,
+      "right": 708.796875,
+      "top": 730,
+      "bottom": 758
+    },
+    "gapContinueToWeb": 6,
+    "gapWebToQuick": 6,
+    "spacer": false
+  },
+  "e2eSummary": {
+    "ok": true,
+    "totalChecks": 53,
+    "keyChecks": [
+      {
+        "id": "continue-no-context-writes-not-lectures",
+        "status": "pass"
+      },
+      {
+        "id": "meta-chat-not-fed-to-continuation-context",
+        "status": "pass"
+      },
+      {
+        "id": "continue-gta-writes-not-lectures",
+        "status": "pass"
+      },
+      {
+        "id": "continue-2hhd-with-context-skips-web-and-writes",
+        "status": "pass"
+      }
+    ]
+  },
+  "probeNotes": "The legacy gap=118 field measures continue → Quick Prompt while skipping the new web-toggle button in between; the E2E dock-controls-grouped check measures continue→web-toggle=6 and web-toggle→Quick Prompt=6."
+}

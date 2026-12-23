@@ -1,0 +1,1753 @@
+{
+  "version": 1,
+  "ok": true,
+  "startedAt": "2026-12-23T13:40:36.139Z",
+  "finishedAt": "2026-12-23T13:41:51.186Z",
+  "pluginDir": "C:\\Git-repo-AI\\6_Dev\\DSH_Plugin\\dsh-composer-ai",
+  "hostUrl": "http://127.0.0.1:54224/?token=[REDACTED]",
+  "hostOutTail": "",
+  "hostErrTail": "",
+  "steps": [
+    {
+      "id": "credentials-copied",
+      "ok": true,
+      "detail": "credentials copied into isolated DSH_HOME (contents not logged)",
+      "extra": {
+        ".credentials.yaml": true,
+        ".env": true
+      }
+    },
+    {
+      "id": "profile-init",
+      "ok": true,
+      "detail": "isolated e2e profile initialized from web template",
+      "extra": {
+        "exitCode": 0,
+        "stderrTail": ""
+      }
+    },
+    {
+      "id": "model-overlay",
+      "ok": true,
+      "detail": "isolated profile model set to deepseek-account/deepseek-flash/low (same as desktop)"
+    },
+    {
+      "id": "plugin-installed",
+      "ok": true,
+      "detail": "plugin linked into isolated profile and listed by --dump-config",
+      "extra": {
+        "exitCode": 0,
+        "listed": true,
+        "stdoutTail": "g:\n          excludedSkills:\n            - official-plugins\n            - personalized-pages\n      - id: present\n        name: '@deepseek-ai/dsh-tool-present'\n      - id: tool-plugin-manager\n        name: '@deepseek-ai/dsh-plugin-manager/tools'\n        disabled: !!js \"!ctx.get('profileContext')\"\n      - id: tool-plugin-market\n        name: '@deepseek-ai/dsh-plugin-market/tools'\n        disabled: !!js \"!ctx.get('profileContext')\"\n# == dsh-composer-ai\n- id: dsh-composer-ai\n  name: dsh-composer-ai\n",
+        "stderrTail": ""
+      }
+    },
+    {
+      "id": "workspace-fixture",
+      "ok": true,
+      "detail": "isolated workspace registry created in temp work dir",
+      "extra": {
+        "workspaceId": "668a8d74-8535-4d3e-8bcf-905fce1ad48f"
+      }
+    },
+    {
+      "id": "host-url",
+      "ok": true,
+      "detail": "dsh web printed tokenized URL"
+    },
+    {
+      "id": "host-http",
+      "ok": true,
+      "detail": "tokenized host URL reachable"
+    },
+    {
+      "id": "ui-driver",
+      "ok": true,
+      "detail": "Playwright UI driver completed",
+      "extra": {
+        "exitCode": 0,
+        "stderrTail": "",
+        "report": {
+          "ok": true,
+          "checks": [
+            {
+              "id": "rpc-requires-auth",
+              "status": "pass",
+              "detail": "Unauthenticated POST to /dsh-composer-ai/prompts/get is refused",
+              "evidence": {
+                "status": 401
+              }
+            },
+            {
+              "id": "session-and-dock",
+              "status": "pass",
+              "detail": "real session created; composer dock mounted with guard",
+              "evidence": {
+                "state": {
+                  "guard": true,
+                  "guardVersion": "0.4.0",
+                  "internals": true,
+                  "dock": true,
+                  "popover": false,
+                  "popoverRows": 0,
+                  "review": null,
+                  "reviewText": "",
+                  "reviewLoading": false,
+                  "reviewStopped": false,
+                  "reviewReadOnly": false,
+                  "reviewError": "",
+                  "editor": false,
+                  "settings": false,
+                  "promptRows": [],
+                  "userMessages": 1,
+                  "dialogs": [],
+                  "web": null,
+                  "usage": null,
+                  "stopButton": false,
+                  "continueButton": false,
+                  "webToggle": true,
+                  "buttons": [
+                    "新建会话",
+                    "收起侧边栏",
+                    "新建会话",
+                    "插件",
+                    "自动化任务",
+                    "从侧边栏取消固定自动化任务",
+                    "更多",
+                    "搜索会话",
+                    "视图选项",
+                    "添加工作区",
+                    "工作区“composer-ai-e2e”的操作",
+                    "在“composer-ai-e2e”中新建会话",
+                    "会话“DOCK_PROBE”的操作",
+                    "归档会话",
+                    "置顶会话",
+                    "账号菜单",
+                    "会话面板",
+                    "更多操作",
+                    "打开右侧边栏",
+                    "对话",
+                    "轨迹",
+                    "更多会话视图",
+                    "环境",
+                    "工作目录操作",
+                    "复制",
+                    "正在分析请求",
+                    "✦\n润色",
+                    "↪\n续写",
+                    "联网核实：自动",
+                    "⌘\n快捷 Prompt\n4 条",
+                    "添加文件或调用指令",
+                    "访问模式，当前：工作区内修改",
+                    "选择模型，当前 DeepSeek-V4.1-Flash，推理等级 Low",
+                    "停止生成",
+                    "新标签页",
+                    "分栏",
+                    "全屏",
+                    "收起右侧边栏"
+                  ]
+                },
+                "bodyTail": "新会话\nCtrl\n+\nAlt\n+\nN\n插件\n自动化任务\n更多\n工作区\ncomposer-ai-e2e\n进行中\nDOCK_PROBE\n刚刚\n俞航\nDOCK_PROBE\n标准模式\n会话面板\n对话\n轨迹\n环境\nwork\nC:\\Users\\yuhang\\AppData\\Local\\Temp\\dsh-composer-ai-e2e-wbBE9W\nDOCK_PROBE\n21:40\n上下文注入\nruntime-context\n上下文注入\nskill-catalog\n上下文注入\ntime-context\n深度求索中\n深度求索中，用时 1秒 ···\n✦\n润色\n↪\n续写\n联网核实：自动\n⌘\n快捷 Prompt\n4 条\n发消息或创建任务, / 调用指令, @ 文件或对话\n工作区内修改\n1214\nDeepSeek-V4.1-Flash\nLow"
+              }
+            },
+            {
+              "id": "dock-controls-grouped",
+              "status": "pass",
+              "detail": "Polish/continue, optional web toggle and Quick Prompt remain adjacent in one group (each gap 0..16px)",
+              "evidence": {
+                "continueRect": {
+                  "left": 393.40625,
+                  "right": 454.765625,
+                  "top": 730,
+                  "bottom": 758
+                },
+                "webRect": {
+                  "left": 460.765625,
+                  "right": 566.765625,
+                  "top": 730,
+                  "bottom": 758
+                },
+                "quickRect": {
+                  "left": 572.765625,
+                  "right": 708.796875,
+                  "top": 730,
+                  "bottom": 758
+                },
+                "gapContinueToWeb": 6,
+                "gapWebToQuick": 6,
+                "spacer": false
+              }
+            },
+            {
+              "id": "dock-matches-composer-card",
+              "status": "pass",
+              "detail": "Dock outer width and left/right edges match the composer card at 1440px",
+              "evidence": {
+                "viewport": {
+                  "width": 1440,
+                  "height": 900
+                },
+                "dock": {
+                  "left": 326.6,
+                  "right": 1101,
+                  "width": 774.4
+                },
+                "card": {
+                  "left": 326.6,
+                  "right": 1101,
+                  "width": 774.4
+                },
+                "cardClass": "GRgSLq_card"
+              }
+            },
+            {
+              "id": "dock-matches-composer-wide",
+              "status": "pass",
+              "detail": "At 2560px wide the dock stays 912px and centered with the composer card, not full-width",
+              "evidence": {
+                "viewport": {
+                  "width": 2560,
+                  "height": 1200
+                },
+                "dock": {
+                  "left": 960.5,
+                  "right": 1872.5,
+                  "width": 912
+                },
+                "card": {
+                  "left": 960.5,
+                  "right": 1872.5,
+                  "width": 912
+                },
+                "cardClass": "GRgSLq_card"
+              }
+            },
+            {
+              "id": "session-context-captured",
+              "status": "pass",
+              "detail": "recent session messages and the active session id are captured for generation",
+              "evidence": {
+                "chars": 19,
+                "hasDockProbe": true,
+                "sessionId": "session-229c1b32-d180-44f7-bb53-b8c5bdc60ae2"
+              }
+            },
+            {
+              "id": "web-auto-default-on",
+              "status": "pass",
+              "detail": "Web verification defaults to auto: only cold mixed alphanumeric terms trigger a lookup; ordinary prose skips it",
+              "evidence": {
+                "webToggle": true
+              }
+            },
+            {
+              "id": "shortcut-ctrl1-default",
+              "status": "pass",
+              "detail": "Ctrl+1 injects the first default prompt",
+              "evidence": {
+                "draft": "请把上面的内容压缩成不超过 5 条要点，只保留结论、依据和下一步。"
+              }
+            },
+            {
+              "id": "shortcut-alt2-fallback",
+              "status": "pass",
+              "detail": "Alt+2 also injects the second prompt as the web fallback",
+              "evidence": {
+                "draft": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+              }
+            },
+            {
+              "id": "popover-opens",
+              "status": "pass",
+              "detail": "Clicking the dock trigger opens a four-row quick-prompt window",
+              "evidence": {
+                "rows": 4,
+                "rect": {
+                  "left": 453.796875,
+                  "top": 340,
+                  "right": 973.796875,
+                  "bottom": 724,
+                  "width": 520,
+                  "height": 384,
+                  "vw": 1440,
+                  "vh": 900
+                }
+              }
+            },
+            {
+              "id": "popover-in-viewport",
+              "status": "pass",
+              "detail": "Quick-prompt window is clamped inside the viewport",
+              "evidence": {
+                "left": 453.796875,
+                "top": 340,
+                "right": 973.796875,
+                "bottom": 724,
+                "width": 520,
+                "height": 384,
+                "vw": 1440,
+                "vh": 900
+              }
+            },
+            {
+              "id": "popover-click-injects",
+              "status": "pass",
+              "detail": "Clicking a prompt row injects it and closes the window",
+              "evidence": {
+                "draft": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+              }
+            },
+            {
+              "id": "shortcut-ignored-in-editor",
+              "status": "pass",
+              "detail": "Ctrl+1 is ignored inside the plugin editor and does not change the composer",
+              "evidence": {
+                "before": "精简总结",
+                "after": "精简总结",
+                "draft": "\n"
+              }
+            },
+            {
+              "id": "concurrent-save-merge",
+              "status": "pass",
+              "detail": "A stale save rebases local edits onto the latest store and keeps both sides' different-prompt changes",
+              "evidence": {
+                "mergeSeen": true,
+                "mergedLocalAndRemote": true
+              }
+            },
+            {
+              "id": "in-session-save-host",
+              "status": "pass",
+              "detail": "Saving the three-way merge writes revision 6 with local prompt 1 and remote prompt 2 edits",
+              "evidence": {
+                "savedMsg": true,
+                "stored": {
+                  "version": 1,
+                  "revision": 6,
+                  "insertMode": "append",
+                  "prompts": [
+                    {
+                      "id": "builtin-summarize",
+                      "title": "测试精简",
+                      "content": "E2E_ALPHA：请只回复收到。"
+                    },
+                    {
+                      "id": "builtin-challenge",
+                      "title": "外部修改的二号",
+                      "content": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+                    },
+                    {
+                      "id": "builtin-next-step",
+                      "title": "继续执行",
+                      "content": "请直接继续执行下一步；先给一句进度，再完成能做的工作并给出验证结果。"
+                    },
+                    {
+                      "id": "builtin-explain",
+                      "title": "通俗解释",
+                      "content": "请用通俗语言解释上面的内容：先给一句结论，再用一个生活类比，最后列关键限制。"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "popover-list-reflects-save",
+              "status": "pass",
+              "detail": "Returning to the list shows the saved prompt title",
+              "evidence": {
+                "rows": [
+                  "Ctrl+1\n测试精简\nE2E_ALPHA：请只回复收到。",
+                  "Ctrl+2\n外部修改的二号\n请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。",
+                  "Ctrl+3\n继续执行\n请直接继续执行下一步；先给一句进度，再完成能做的工作并给出验证结果。",
+                  "Ctrl+4\n通俗解释\n请用通俗语言解释上面的内容：先给一句结论，再用一个生活类比，最后列关键限制。"
+                ]
+              }
+            },
+            {
+              "id": "shortcut-after-session-save",
+              "status": "pass",
+              "detail": "Ctrl+1 uses the prompt saved in the session editor",
+              "evidence": {
+                "draft": "E2E_ALPHA：请只回复收到。"
+              }
+            },
+            {
+              "id": "append-shortcut-second",
+              "status": "pass",
+              "detail": "Ctrl+2 appends the next prompt to the existing draft in append mode",
+              "evidence": {
+                "draft": "E2E_ALPHA：请只回复收到。\n\n请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+              }
+            },
+            {
+              "id": "shortcut-ignored-outside-composer",
+              "status": "pass",
+              "detail": "Ctrl+2 is ignored while focus is in a non-composer input",
+              "evidence": {
+                "searchOpened": true,
+                "outsideInput": {
+                  "tag": "INPUT",
+                  "type": "text",
+                  "placeholder": "搜索会话名称",
+                  "aria": ""
+                },
+                "draft": "\n"
+              }
+            },
+            {
+              "id": "settings-section-opens",
+              "status": "pass",
+              "detail": "Settings opens the Composer AI plugin page",
+              "evidence": {
+                "opened": true,
+                "settings": true
+              }
+            },
+            {
+              "id": "settings-save-host",
+              "status": "pass",
+              "detail": "Plugin settings save revision 7 to the same global store",
+              "evidence": {
+                "saved": true,
+                "stored": {
+                  "version": 1,
+                  "revision": 7,
+                  "insertMode": "append",
+                  "prompts": [
+                    {
+                      "id": "builtin-summarize",
+                      "title": "设置页 Prompt",
+                      "content": "SETTINGS_ALPHA：请只回复收到。"
+                    },
+                    {
+                      "id": "builtin-challenge",
+                      "title": "外部修改的二号",
+                      "content": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+                    },
+                    {
+                      "id": "builtin-next-step",
+                      "title": "继续执行",
+                      "content": "请直接继续执行下一步；先给一句进度，再完成能做的工作并给出验证结果。"
+                    },
+                    {
+                      "id": "builtin-explain",
+                      "title": "通俗解释",
+                      "content": "请用通俗语言解释上面的内容：先给一句结论，再用一个生活类比，最后列关键限制。"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "settings-closes",
+              "status": "pass",
+              "detail": "Settings dialog closes after saving so the composer is interactive again",
+              "evidence": {
+                "closed": true,
+                "dialogs": []
+              }
+            },
+            {
+              "id": "shortcut-after-settings-save",
+              "status": "pass",
+              "detail": "Ctrl+1 uses the prompt saved on the plugin settings page",
+              "evidence": {
+                "draft": "SETTINGS_ALPHA：请只回复收到。"
+              }
+            },
+            {
+              "id": "merge-conflict-blocks-save",
+              "status": "pass",
+              "detail": "Same-prompt delete/edit divergence blocks another save and offers a load-latest action",
+              "evidence": {
+                "blockedSeen": true,
+                "state": {
+                  "saveDisabled": true,
+                  "title": "本地冲突版",
+                  "reset": true
+                }
+              }
+            },
+            {
+              "id": "merge-load-latest-clears-block",
+              "status": "pass",
+              "detail": "Load latest refreshes base/state, clears mergeBlocked, and re-enables save",
+              "evidence": {
+                "saveDisabled": false,
+                "title": "远端冲突版",
+                "content": "REMOTE_CONFLICT"
+              }
+            },
+            {
+              "id": "merge-manual-retry-saves",
+              "status": "pass",
+              "detail": "After loading latest, a fresh edit can be saved without resurrecting the abandoned conflict",
+              "evidence": {
+                "saved": true,
+                "stored": {
+                  "version": 1,
+                  "revision": 21,
+                  "insertMode": "append",
+                  "prompts": [
+                    {
+                      "id": "builtin-summarize",
+                      "title": "设置页 Prompt",
+                      "content": "REMOTE_CONFLICT"
+                    },
+                    {
+                      "id": "builtin-challenge",
+                      "title": "外部修改的二号",
+                      "content": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+                    },
+                    {
+                      "id": "builtin-next-step",
+                      "title": "继续执行",
+                      "content": "请直接继续执行下一步；先给一句进度，再完成能做的工作并给出验证结果。"
+                    },
+                    {
+                      "id": "builtin-explain",
+                      "title": "通俗解释",
+                      "content": "请用通俗语言解释上面的内容：先给一句结论，再用一个生活类比，最后列关键限制。"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "polish-float-opens",
+              "status": "pass",
+              "detail": "Clicking 润色 opens a floating review box",
+              "evidence": {
+                "review": "polish"
+              }
+            },
+            {
+              "id": "polish-result-arrived",
+              "status": "pass",
+              "detail": "Real model returns non-empty polish text",
+              "evidence": {
+                "resultTail": "我觉得这个功能很有用：写东西时能更快，文字看起来也更专业。",
+                "error": ""
+              }
+            },
+            {
+              "id": "polish-draft-untouched-while-reviewing",
+              "status": "pass",
+              "detail": "Review panel never writes into the draft by itself",
+              "evidence": {
+                "draftAfter": "这个功能我觉得是很有用，它可以帮我们写东西的时候更加快，而且还能让文字看起来更加专业。"
+              }
+            },
+            {
+              "id": "review-in-viewport",
+              "status": "pass",
+              "detail": "Floating review box is clamped inside the viewport",
+              "evidence": {
+                "left": 373.796875,
+                "top": 383.0625,
+                "right": 1053.796875,
+                "bottom": 722,
+                "width": 680,
+                "height": 338.9375,
+                "vw": 1440,
+                "vh": 900
+              }
+            },
+            {
+              "id": "review-html-rendered-as-text",
+              "status": "pass",
+              "detail": "HTML in an LLM review result stays plain text and executes nothing",
+              "evidence": {
+                "value": "<img src=x onerror=\"window.__dshCaiXss=1\">",
+                "xss": false,
+                "imgs": 0
+              }
+            },
+            {
+              "id": "polish-apply-edited-result",
+              "status": "pass",
+              "detail": "Applying the edited polish result replaces the draft",
+              "evidence": {
+                "applied": "人工审阅后的润色结果：这个功能很实用，能让写作更快、表达更专业。"
+              }
+            },
+            {
+              "id": "apply-does-not-send-message",
+              "status": "pass",
+              "detail": "Applying a review result does not submit/send the message",
+              "evidence": {
+                "before": 1,
+                "after": 1
+              }
+            },
+            {
+              "id": "continue-result-arrived",
+              "status": "pass",
+              "detail": "Real model returns non-empty continuation text",
+              "evidence": {
+                "resultTail": "雨点砸在铁皮雨棚上，密密层层，像有谁在天上不停倒一簸箕碎石子。窗玻璃被水淌成毛玻璃，外头的路灯只剩一团晕黄，晃来晃去，照不出三米远。屋檐下的排水管咕噜咕噜响，一时满一时空，像憋着气的人在水里咳。屋里的灯忽地闪了一下，又稳住了。"
+              }
+            },
+            {
+              "id": "continue-usage-reported",
+              "status": "pass",
+              "detail": "Completed continuation shows model token usage (output + total)",
+              "evidence": {
+                "usage": {
+                  "text": "模型用量：输入 450（缓存 256） · 输出 117 · 总计 567 tokens",
+                  "output": 117
+                }
+              }
+            },
+            {
+              "id": "continue-plain-prose-skips-web",
+              "status": "pass",
+              "detail": "Ordinary prose continuation skips web search under default auto mode",
+              "evidence": {
+                "web": null
+              }
+            },
+            {
+              "id": "continue-draft-untouched",
+              "status": "pass",
+              "detail": "Draft stays unchanged while the continuation is under review",
+              "evidence": {
+                "draft": "夜里，雨下得很大，"
+              }
+            },
+            {
+              "id": "continue-apply-joins-naturally",
+              "status": "pass",
+              "detail": "Applying continuation joins it to the end of the Chinese draft without a stray space or newline",
+              "evidence": {
+                "applied": "夜里，雨下得很大，屋里传来一阵急促的脚步声。"
+              }
+            },
+            {
+              "id": "continue-stream-visible-before-done",
+              "status": "pass",
+              "detail": "Continuation text is visible while the job is still running (before completion) with a Stop button",
+              "evidence": {
+                "chars": 6,
+                "head": "卷起铁皮屋檐",
+                "loading": true,
+                "stopButton": true
+              }
+            },
+            {
+              "id": "continue-stop-keeps-partial",
+              "status": "pass",
+              "detail": "Stop aborts the job but keeps editable partial text and offers Continue writing",
+              "evidence": {
+                "chars": 6,
+                "stopped": true,
+                "readOnly": false
+              }
+            },
+            {
+              "id": "continue-after-edit-continues",
+              "status": "pass",
+              "detail": "After editing stopped text, Continue writing keeps the edited prefix and appends new text",
+              "evidence": {
+                "editedChars": 18,
+                "finalChars": 92,
+                "tail": "卷起铁皮屋檐【人工补充：灯塔亮了。】卷起铁皮屋檐，冷风裹着铁锈味灌进走廊，灯笼似的灯罩在墙角晃了两下。灯塔亮了。那道白光扫过海面，把整片黑水照得发白，又缓缓移开，留下一道被割开的暗影。"
+              }
+            },
+            {
+              "id": "continue-after-edit-usage-reported",
+              "status": "pass",
+              "detail": "The continuation after edit reports its own model token usage",
+              "evidence": {
+                "usage": {
+                  "text": "模型用量：输入 456（缓存 256） · 输出 161 · 总计 617 tokens",
+                  "output": 161
+                }
+              }
+            },
+            {
+              "id": "continue-does-not-reply-as-assistant",
+              "status": "pass",
+              "detail": "Continue on '你好deepseek' gives continuation text, not an assistant self-introduction",
+              "evidence": {
+                "textHead": "，屏幕的光映在他脸上，一点一点晕开，像水渍洇透了旧纸。他把手指搭在键盘上，又收了回去，反复了几次，最后把整只手摊平在桌面，掌心的汗印在金属边缘，留下一层模糊的指纹。旁边的烟灰缸里堆着半截没抽完的烟，烟灰积了薄薄一层，像落了灰的窗台。他盯着那行字看了很久，忽然笑了一下，声音压得很低"
+              }
+            },
+            {
+              "id": "discard-closes-and-aborts",
+              "status": "pass",
+              "detail": "Discard closes the float during generation and leaves the draft unchanged",
+              "evidence": {
+                "closed": true,
+                "stillClosedAndSameDraft": true
+              }
+            },
+            {
+              "id": "draft-change-review-has-result",
+              "status": "pass",
+              "detail": "Real polish returns text for the draft-edit apply test",
+              "evidence": {
+                "tail": "请将下面这句话改得更清楚：“这个东西不太好用。”"
+              }
+            },
+            {
+              "id": "draft-change-applies-anyway",
+              "status": "pass",
+              "detail": "Apply directly replaces the latest draft with the polished result after the composer was edited during review; the float closes",
+              "evidence": {
+                "editedDraft": "请把这句话改得更清楚：这个东西不太好用。（我改过）",
+                "applied": "请将下面这句话改得更清楚：“这个东西不太好用。”",
+                "review": null
+              }
+            },
+            {
+              "id": "continue-no-context-writes-not-lectures",
+              "status": "pass",
+              "detail": "With no 2dhd draft context, auto term lookup finds game-art sources and writes game art; no ambiguity lecture",
+              "evidence": {
+                "textHead": "2dHD 是一种把复古像素美术与现代化渲染技术结合起来的视觉风格。它的核心做法是让角色和部分场景元素保持 2D 像素精灵的形态，同时把这些精灵放进带有体积光、景深、动态阴影和分层灯光的实时 3D 环境里，从而在保留像素画怀旧质感的同时，获得现代游戏画面所需的立体感与氛围层次。这一风格由《八方旅人》系列发扬光大，随后被不少独立游戏和复古题材作品借鉴，逐渐成为一类可辨识的美术标签。严格来说，2dHD 并不等同于单纯的像素滤镜或高清重制，它更像是一套关于镜头、光照、材质与像素比例的整体设计语言：镜头可以倾斜、推拉和虚化，",
+                "lectured": false,
+                "web": {
+                  "ok": true,
+                  "text": "联网核实：4 组查询 · 3 条来源\n查看来源（搜索摘要是外部内容，请核对）",
+                  "items": 3,
+                  "links": 3
+                },
+                "contextChars": 19,
+                "ctxHas2dhd": false,
+                "contextHead": "用户：DOCK_PROBE 21:40",
+                "reviewError": ""
+              }
+            },
+            {
+              "id": "session-context-seeded",
+              "status": "pass",
+              "detail": "captured session context includes a 2dhd game-art reference (seed or its acknowledgement)",
+              "evidence": {
+                "chars": 22,
+                "head": "用户：补充一下：2dhd是一种游戏美术风格。"
+              }
+            },
+            {
+              "id": "continue-context-only-2dhd",
+              "status": "pass",
+              "detail": "With the session context and web still off, 2dhd continues as game art without any search call",
+              "evidence": {
+                "textHead": "被许多独立游戏创作者反复使用的美术风格，它的核心在于用二维手绘素材，在三维空间中搭建出伪透视的立体场景。角色的身体通常是竖立的纸片，随着视角转动而翻转，但镜头又往往被限制在固定的轴线上，让玩家看到的世界既像绘本又像棋盘格。这种风格叫起来拗口，实际观感却很清楚：树是扁的，路有厚度，建筑有纵深感，而人永远停在一条不可逾越的平面上。",
+                "web": null,
+                "contextChars": 22
+              }
+            },
+            {
+              "id": "continue-web-grounded-2dhd",
+              "status": "pass",
+              "detail": "With web verification back in auto mode, '2dhd是一种' continues as game-art style with focused sources shown, not PDB protein",
+              "evidence": {
+                "textHead": "融合了传统2D像素点阵与3D光影效果的游戏美术风格。它的画面主体仍是像素化的角色与场景，但借助3D引擎，在透视、景深、动态光照和粒子特效上做了深度处理，使像素画不再停留在平面的16-bit时代质感，而呈现出暗部沉得下去、亮部被光效提亮的层次感。玩家看到的像素角色与建筑依然带有虚构感，投来的光影却是近似真实的动态投射，这种虚实反差正是该风格最鲜明的辨识度。它的色彩往往借鉴当年宝石般的鲜艳色调，配合夸张的景深与移轴般的镜头处理，让场景带有一",
+                "web": {
+                  "ok": true,
+                  "text": "联网核实：4 组查询 · 3 条来源\n查看来源（搜索摘要是外部内容，请核对）",
+                  "items": 3,
+                  "links": 3
+                },
+                "contextChars": 22,
+                "webToggle": true
+              }
+            },
+            {
+              "id": "meta-chat-not-fed-to-continuation-context",
+              "status": "pass",
+              "detail": "Meta complaints and assistant analysis are excluded; only short user domain hints remain in context",
+              "evidence": {
+                "contextChars": 0,
+                "head": ""
+              }
+            },
+            {
+              "id": "continue-gta-writes-not-lectures",
+              "status": "pass",
+              "detail": "After the meta complaint is in chat, 'GTA 是一种' still writes as the game series instead of lecturing about ambiguity",
+              "evidence": {
+                "textHead": "以开放世界、犯罪题材和高度自由的玩法著称的游戏系列，全称 Grand Theft Auto。玩家通常在虚拟城市里开车、接任务、惹麻烦，再想办法从警察的追捕中脱身。它一边因为暴力与争议被反复讨论，一边又凭借庞大的地图、密集的细节和黑色幽默的叙事成为游戏史上最具影响力的作品之一。",
+                "lectured": false,
+                "web": null,
+                "contextChars": 0
+              }
+            },
+            {
+              "id": "continue-2hhd-with-context-skips-web-and-writes",
+              "status": "pass",
+              "detail": "When the draft already carries its pixel/lighting domain, '2hHD 是一种…' does not web-search (avoiding the PDB 2HHD mismatch) and just keeps writing",
+              "evidence": {
+                "textHead": "它并不追求写实，更像是在低分辨率的骨架外面披了一层会呼吸的皮。像素块本身的颗粒感被刻意保留，但每一颗像素都被赋予了高度、粗糙度甚至自发光参数，于是当光源从天顶扫过时，原本扁平的瓦片屋顶会泛起一层柔和的高光，树冠边缘的锯齿也会被次表面散射软化成一团温润的绿雾。景深则负责把视线钉在焦点上：近处的灯笼虚化成暖色的圆斑，远处山脊的轮廓线却清晰地浮在暮色里，像是有人用钢笔在宣纸上描过一遍。粒子效果是这套风格的呼吸，落叶、尘埃、萤火、火星，每一粒都带着各自的物理参数和生命周期，它们穿过光",
+                "web": null,
+                "lectured": false
+              }
+            }
+          ],
+          "info": {
+            "signedIn": true,
+            "noticeClosed": true,
+            "settingsClosed": true,
+            "finalState": {
+              "guard": true,
+              "guardVersion": "0.4.0",
+              "internals": true,
+              "dock": true,
+              "popover": false,
+              "popoverRows": 0,
+              "review": null,
+              "reviewText": "",
+              "reviewLoading": false,
+              "reviewStopped": false,
+              "reviewReadOnly": false,
+              "reviewError": "",
+              "editor": false,
+              "settings": false,
+              "promptRows": [],
+              "userMessages": 3,
+              "dialogs": [],
+              "web": null,
+              "usage": null,
+              "stopButton": false,
+              "continueButton": false,
+              "webToggle": true,
+              "buttons": [
+                "新建会话",
+                "收起侧边栏",
+                "新建会话",
+                "插件",
+                "自动化任务",
+                "从侧边栏取消固定自动化任务",
+                "更多",
+                "搜索会话",
+                "视图选项",
+                "添加工作区",
+                "工作区“composer-ai-e2e”的操作",
+                "在“composer-ai-e2e”中新建会话",
+                "会话“DOCK_PROBE”的操作",
+                "归档会话",
+                "置顶会话",
+                "账号菜单",
+                "会话面板",
+                "更多操作",
+                "打开右侧边栏",
+                "对话",
+                "轨迹",
+                "更多会话视图",
+                "环境",
+                "工作目录操作",
+                "复制",
+                "已完成，用时 18秒",
+                "复制",
+                "好的回答",
+                "有问题的回答",
+                "在新对话中分支",
+                "用量 192K tok",
+                "复制",
+                "已完成，用时 1秒",
+                "复制",
+                "好的回答",
+                "有问题的回答",
+                "在新对话中分支",
+                "用量 31.1K tok",
+                "复制",
+                "已完成，用时 2秒",
+                "复制",
+                "好的回答",
+                "有问题的回答",
+                "在新对话中分支",
+                "用量 31.5K tok",
+                "✦\n润色",
+                "↪\n续写",
+                "联网核实：自动",
+                "⌘\n快捷 Prompt\n4 条",
+                "添加文件或调用指令",
+                "访问模式，当前：工作区内修改",
+                "选择模型，当前 DeepSeek-V4.1-Flash，推理等级 Low",
+                "发送消息",
+                "3 轮 11 步 · 257 tok/s",
+                "254K tok · 缓存命中 93%",
+                "上下文已用 3%",
+                "新标签页",
+                "分栏",
+                "全屏",
+                "收起右侧边栏"
+              ]
+            },
+            "finalBodyTail": "环境\nwork\nC:\\Users\\yuhang\\AppData\\Local\\Temp\\dsh-composer-ai-e2e-wbBE9W\nDOCK_PROBE\n21:40\n已完成\n已完成，用时 18秒\n\nDOCK_PROBE received. 请说明希望我处理什么任务。\n\n用量 192K tok\n21:41\n补充一下：2dhd是一种游戏美术风格。\n21:41\n已完成\n已完成，用时 1秒\n\n明白，2DHD（HD-2D）是一种游戏美术风格：它把像素或手绘的 2D 素材与现代光影、景深等渲染结合起来，形成复古又与高清画面融合的效果。\n\n目前还没有具体的写作或生成任务，请告诉我你希望我接下来做什么。\n\n用量 31.1K tok\n21:41\nGTA 和 2hHD 这种缩写总是被模型写成“语境不唯一，可能是金融代号或仓库目录名，读者得自己判断”。别再说教了，直接顺着作者的稿子写。\n21:41\n已完成\n已完成，用时 2秒\n\nGTA 是开放世界游戏里绕不开的名字，而 2DHD 则代表了另一条路：用高清光影、景深和动态效果重新包装 2D 像素画面，让复古质感看起来更精致。一个追求自由 roam 的现代都市，一个把怀旧审美推向极致，放在一起看，正好是游戏美术与玩法演进的两种方向。\n\n用量 31.5K tok\n21:41\n✦\n润色\n↪\n续写\n联网核实：自动\n⌘\n快捷 Prompt\n4 条\n\n\n\n\n发消息或创建任务, / 调用指令, @ 文件或对话\n工作区内修改\n1214\nDeepSeek-V4.1-Flash\nLow\n3 轮 11 步·257 tok/s\n254K tok·缓存命中 93%\n3%",
+            "hostStore": {
+              "version": 1,
+              "revision": 21,
+              "insertMode": "append",
+              "prompts": [
+                {
+                  "id": "builtin-summarize",
+                  "title": "设置页 Prompt",
+                  "content": "REMOTE_CONFLICT"
+                },
+                {
+                  "id": "builtin-challenge",
+                  "title": "外部修改的二号",
+                  "content": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+                },
+                {
+                  "id": "builtin-next-step",
+                  "title": "继续执行",
+                  "content": "请直接继续执行下一步；先给一句进度，再完成能做的工作并给出验证结果。"
+                },
+                {
+                  "id": "builtin-explain",
+                  "title": "通俗解释",
+                  "content": "请用通俗语言解释上面的内容：先给一句结论，再用一个生活类比，最后列关键限制。"
+                }
+              ]
+            },
+            "errors": []
+          }
+        }
+      }
+    }
+  ],
+  "ui": {
+    "ok": true,
+    "checks": [
+      {
+        "id": "rpc-requires-auth",
+        "status": "pass",
+        "detail": "Unauthenticated POST to /dsh-composer-ai/prompts/get is refused",
+        "evidence": {
+          "status": 401
+        }
+      },
+      {
+        "id": "session-and-dock",
+        "status": "pass",
+        "detail": "real session created; composer dock mounted with guard",
+        "evidence": {
+          "state": {
+            "guard": true,
+            "guardVersion": "0.4.0",
+            "internals": true,
+            "dock": true,
+            "popover": false,
+            "popoverRows": 0,
+            "review": null,
+            "reviewText": "",
+            "reviewLoading": false,
+            "reviewStopped": false,
+            "reviewReadOnly": false,
+            "reviewError": "",
+            "editor": false,
+            "settings": false,
+            "promptRows": [],
+            "userMessages": 1,
+            "dialogs": [],
+            "web": null,
+            "usage": null,
+            "stopButton": false,
+            "continueButton": false,
+            "webToggle": true,
+            "buttons": [
+              "新建会话",
+              "收起侧边栏",
+              "新建会话",
+              "插件",
+              "自动化任务",
+              "从侧边栏取消固定自动化任务",
+              "更多",
+              "搜索会话",
+              "视图选项",
+              "添加工作区",
+              "工作区“composer-ai-e2e”的操作",
+              "在“composer-ai-e2e”中新建会话",
+              "会话“DOCK_PROBE”的操作",
+              "归档会话",
+              "置顶会话",
+              "账号菜单",
+              "会话面板",
+              "更多操作",
+              "打开右侧边栏",
+              "对话",
+              "轨迹",
+              "更多会话视图",
+              "环境",
+              "工作目录操作",
+              "复制",
+              "正在分析请求",
+              "✦\n润色",
+              "↪\n续写",
+              "联网核实：自动",
+              "⌘\n快捷 Prompt\n4 条",
+              "添加文件或调用指令",
+              "访问模式，当前：工作区内修改",
+              "选择模型，当前 DeepSeek-V4.1-Flash，推理等级 Low",
+              "停止生成",
+              "新标签页",
+              "分栏",
+              "全屏",
+              "收起右侧边栏"
+            ]
+          },
+          "bodyTail": "新会话\nCtrl\n+\nAlt\n+\nN\n插件\n自动化任务\n更多\n工作区\ncomposer-ai-e2e\n进行中\nDOCK_PROBE\n刚刚\n俞航\nDOCK_PROBE\n标准模式\n会话面板\n对话\n轨迹\n环境\nwork\nC:\\Users\\yuhang\\AppData\\Local\\Temp\\dsh-composer-ai-e2e-wbBE9W\nDOCK_PROBE\n21:40\n上下文注入\nruntime-context\n上下文注入\nskill-catalog\n上下文注入\ntime-context\n深度求索中\n深度求索中，用时 1秒 ···\n✦\n润色\n↪\n续写\n联网核实：自动\n⌘\n快捷 Prompt\n4 条\n发消息或创建任务, / 调用指令, @ 文件或对话\n工作区内修改\n1214\nDeepSeek-V4.1-Flash\nLow"
+        }
+      },
+      {
+        "id": "dock-controls-grouped",
+        "status": "pass",
+        "detail": "Polish/continue, optional web toggle and Quick Prompt remain adjacent in one group (each gap 0..16px)",
+        "evidence": {
+          "continueRect": {
+            "left": 393.40625,
+            "right": 454.765625,
+            "top": 730,
+            "bottom": 758
+          },
+          "webRect": {
+            "left": 460.765625,
+            "right": 566.765625,
+            "top": 730,
+            "bottom": 758
+          },
+          "quickRect": {
+            "left": 572.765625,
+            "right": 708.796875,
+            "top": 730,
+            "bottom": 758
+          },
+          "gapContinueToWeb": 6,
+          "gapWebToQuick": 6,
+          "spacer": false
+        }
+      },
+      {
+        "id": "dock-matches-composer-card",
+        "status": "pass",
+        "detail": "Dock outer width and left/right edges match the composer card at 1440px",
+        "evidence": {
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "dock": {
+            "left": 326.6,
+            "right": 1101,
+            "width": 774.4
+          },
+          "card": {
+            "left": 326.6,
+            "right": 1101,
+            "width": 774.4
+          },
+          "cardClass": "GRgSLq_card"
+        }
+      },
+      {
+        "id": "dock-matches-composer-wide",
+        "status": "pass",
+        "detail": "At 2560px wide the dock stays 912px and centered with the composer card, not full-width",
+        "evidence": {
+          "viewport": {
+            "width": 2560,
+            "height": 1200
+          },
+          "dock": {
+            "left": 960.5,
+            "right": 1872.5,
+            "width": 912
+          },
+          "card": {
+            "left": 960.5,
+            "right": 1872.5,
+            "width": 912
+          },
+          "cardClass": "GRgSLq_card"
+        }
+      },
+      {
+        "id": "session-context-captured",
+        "status": "pass",
+        "detail": "recent session messages and the active session id are captured for generation",
+        "evidence": {
+          "chars": 19,
+          "hasDockProbe": true,
+          "sessionId": "session-229c1b32-d180-44f7-bb53-b8c5bdc60ae2"
+        }
+      },
+      {
+        "id": "web-auto-default-on",
+        "status": "pass",
+        "detail": "Web verification defaults to auto: only cold mixed alphanumeric terms trigger a lookup; ordinary prose skips it",
+        "evidence": {
+          "webToggle": true
+        }
+      },
+      {
+        "id": "shortcut-ctrl1-default",
+        "status": "pass",
+        "detail": "Ctrl+1 injects the first default prompt",
+        "evidence": {
+          "draft": "请把上面的内容压缩成不超过 5 条要点，只保留结论、依据和下一步。"
+        }
+      },
+      {
+        "id": "shortcut-alt2-fallback",
+        "status": "pass",
+        "detail": "Alt+2 also injects the second prompt as the web fallback",
+        "evidence": {
+          "draft": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+        }
+      },
+      {
+        "id": "popover-opens",
+        "status": "pass",
+        "detail": "Clicking the dock trigger opens a four-row quick-prompt window",
+        "evidence": {
+          "rows": 4,
+          "rect": {
+            "left": 453.796875,
+            "top": 340,
+            "right": 973.796875,
+            "bottom": 724,
+            "width": 520,
+            "height": 384,
+            "vw": 1440,
+            "vh": 900
+          }
+        }
+      },
+      {
+        "id": "popover-in-viewport",
+        "status": "pass",
+        "detail": "Quick-prompt window is clamped inside the viewport",
+        "evidence": {
+          "left": 453.796875,
+          "top": 340,
+          "right": 973.796875,
+          "bottom": 724,
+          "width": 520,
+          "height": 384,
+          "vw": 1440,
+          "vh": 900
+        }
+      },
+      {
+        "id": "popover-click-injects",
+        "status": "pass",
+        "detail": "Clicking a prompt row injects it and closes the window",
+        "evidence": {
+          "draft": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+        }
+      },
+      {
+        "id": "shortcut-ignored-in-editor",
+        "status": "pass",
+        "detail": "Ctrl+1 is ignored inside the plugin editor and does not change the composer",
+        "evidence": {
+          "before": "精简总结",
+          "after": "精简总结",
+          "draft": "\n"
+        }
+      },
+      {
+        "id": "concurrent-save-merge",
+        "status": "pass",
+        "detail": "A stale save rebases local edits onto the latest store and keeps both sides' different-prompt changes",
+        "evidence": {
+          "mergeSeen": true,
+          "mergedLocalAndRemote": true
+        }
+      },
+      {
+        "id": "in-session-save-host",
+        "status": "pass",
+        "detail": "Saving the three-way merge writes revision 6 with local prompt 1 and remote prompt 2 edits",
+        "evidence": {
+          "savedMsg": true,
+          "stored": {
+            "version": 1,
+            "revision": 6,
+            "insertMode": "append",
+            "prompts": [
+              {
+                "id": "builtin-summarize",
+                "title": "测试精简",
+                "content": "E2E_ALPHA：请只回复收到。"
+              },
+              {
+                "id": "builtin-challenge",
+                "title": "外部修改的二号",
+                "content": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+              },
+              {
+                "id": "builtin-next-step",
+                "title": "继续执行",
+                "content": "请直接继续执行下一步；先给一句进度，再完成能做的工作并给出验证结果。"
+              },
+              {
+                "id": "builtin-explain",
+                "title": "通俗解释",
+                "content": "请用通俗语言解释上面的内容：先给一句结论，再用一个生活类比，最后列关键限制。"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "popover-list-reflects-save",
+        "status": "pass",
+        "detail": "Returning to the list shows the saved prompt title",
+        "evidence": {
+          "rows": [
+            "Ctrl+1\n测试精简\nE2E_ALPHA：请只回复收到。",
+            "Ctrl+2\n外部修改的二号\n请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。",
+            "Ctrl+3\n继续执行\n请直接继续执行下一步；先给一句进度，再完成能做的工作并给出验证结果。",
+            "Ctrl+4\n通俗解释\n请用通俗语言解释上面的内容：先给一句结论，再用一个生活类比，最后列关键限制。"
+          ]
+        }
+      },
+      {
+        "id": "shortcut-after-session-save",
+        "status": "pass",
+        "detail": "Ctrl+1 uses the prompt saved in the session editor",
+        "evidence": {
+          "draft": "E2E_ALPHA：请只回复收到。"
+        }
+      },
+      {
+        "id": "append-shortcut-second",
+        "status": "pass",
+        "detail": "Ctrl+2 appends the next prompt to the existing draft in append mode",
+        "evidence": {
+          "draft": "E2E_ALPHA：请只回复收到。\n\n请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+        }
+      },
+      {
+        "id": "shortcut-ignored-outside-composer",
+        "status": "pass",
+        "detail": "Ctrl+2 is ignored while focus is in a non-composer input",
+        "evidence": {
+          "searchOpened": true,
+          "outsideInput": {
+            "tag": "INPUT",
+            "type": "text",
+            "placeholder": "搜索会话名称",
+            "aria": ""
+          },
+          "draft": "\n"
+        }
+      },
+      {
+        "id": "settings-section-opens",
+        "status": "pass",
+        "detail": "Settings opens the Composer AI plugin page",
+        "evidence": {
+          "opened": true,
+          "settings": true
+        }
+      },
+      {
+        "id": "settings-save-host",
+        "status": "pass",
+        "detail": "Plugin settings save revision 7 to the same global store",
+        "evidence": {
+          "saved": true,
+          "stored": {
+            "version": 1,
+            "revision": 7,
+            "insertMode": "append",
+            "prompts": [
+              {
+                "id": "builtin-summarize",
+                "title": "设置页 Prompt",
+                "content": "SETTINGS_ALPHA：请只回复收到。"
+              },
+              {
+                "id": "builtin-challenge",
+                "title": "外部修改的二号",
+                "content": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+              },
+              {
+                "id": "builtin-next-step",
+                "title": "继续执行",
+                "content": "请直接继续执行下一步；先给一句进度，再完成能做的工作并给出验证结果。"
+              },
+              {
+                "id": "builtin-explain",
+                "title": "通俗解释",
+                "content": "请用通俗语言解释上面的内容：先给一句结论，再用一个生活类比，最后列关键限制。"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "settings-closes",
+        "status": "pass",
+        "detail": "Settings dialog closes after saving so the composer is interactive again",
+        "evidence": {
+          "closed": true,
+          "dialogs": []
+        }
+      },
+      {
+        "id": "shortcut-after-settings-save",
+        "status": "pass",
+        "detail": "Ctrl+1 uses the prompt saved on the plugin settings page",
+        "evidence": {
+          "draft": "SETTINGS_ALPHA：请只回复收到。"
+        }
+      },
+      {
+        "id": "merge-conflict-blocks-save",
+        "status": "pass",
+        "detail": "Same-prompt delete/edit divergence blocks another save and offers a load-latest action",
+        "evidence": {
+          "blockedSeen": true,
+          "state": {
+            "saveDisabled": true,
+            "title": "本地冲突版",
+            "reset": true
+          }
+        }
+      },
+      {
+        "id": "merge-load-latest-clears-block",
+        "status": "pass",
+        "detail": "Load latest refreshes base/state, clears mergeBlocked, and re-enables save",
+        "evidence": {
+          "saveDisabled": false,
+          "title": "远端冲突版",
+          "content": "REMOTE_CONFLICT"
+        }
+      },
+      {
+        "id": "merge-manual-retry-saves",
+        "status": "pass",
+        "detail": "After loading latest, a fresh edit can be saved without resurrecting the abandoned conflict",
+        "evidence": {
+          "saved": true,
+          "stored": {
+            "version": 1,
+            "revision": 21,
+            "insertMode": "append",
+            "prompts": [
+              {
+                "id": "builtin-summarize",
+                "title": "设置页 Prompt",
+                "content": "REMOTE_CONFLICT"
+              },
+              {
+                "id": "builtin-challenge",
+                "title": "外部修改的二号",
+                "content": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+              },
+              {
+                "id": "builtin-next-step",
+                "title": "继续执行",
+                "content": "请直接继续执行下一步；先给一句进度，再完成能做的工作并给出验证结果。"
+              },
+              {
+                "id": "builtin-explain",
+                "title": "通俗解释",
+                "content": "请用通俗语言解释上面的内容：先给一句结论，再用一个生活类比，最后列关键限制。"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "polish-float-opens",
+        "status": "pass",
+        "detail": "Clicking 润色 opens a floating review box",
+        "evidence": {
+          "review": "polish"
+        }
+      },
+      {
+        "id": "polish-result-arrived",
+        "status": "pass",
+        "detail": "Real model returns non-empty polish text",
+        "evidence": {
+          "resultTail": "我觉得这个功能很有用：写东西时能更快，文字看起来也更专业。",
+          "error": ""
+        }
+      },
+      {
+        "id": "polish-draft-untouched-while-reviewing",
+        "status": "pass",
+        "detail": "Review panel never writes into the draft by itself",
+        "evidence": {
+          "draftAfter": "这个功能我觉得是很有用，它可以帮我们写东西的时候更加快，而且还能让文字看起来更加专业。"
+        }
+      },
+      {
+        "id": "review-in-viewport",
+        "status": "pass",
+        "detail": "Floating review box is clamped inside the viewport",
+        "evidence": {
+          "left": 373.796875,
+          "top": 383.0625,
+          "right": 1053.796875,
+          "bottom": 722,
+          "width": 680,
+          "height": 338.9375,
+          "vw": 1440,
+          "vh": 900
+        }
+      },
+      {
+        "id": "review-html-rendered-as-text",
+        "status": "pass",
+        "detail": "HTML in an LLM review result stays plain text and executes nothing",
+        "evidence": {
+          "value": "<img src=x onerror=\"window.__dshCaiXss=1\">",
+          "xss": false,
+          "imgs": 0
+        }
+      },
+      {
+        "id": "polish-apply-edited-result",
+        "status": "pass",
+        "detail": "Applying the edited polish result replaces the draft",
+        "evidence": {
+          "applied": "人工审阅后的润色结果：这个功能很实用，能让写作更快、表达更专业。"
+        }
+      },
+      {
+        "id": "apply-does-not-send-message",
+        "status": "pass",
+        "detail": "Applying a review result does not submit/send the message",
+        "evidence": {
+          "before": 1,
+          "after": 1
+        }
+      },
+      {
+        "id": "continue-result-arrived",
+        "status": "pass",
+        "detail": "Real model returns non-empty continuation text",
+        "evidence": {
+          "resultTail": "雨点砸在铁皮雨棚上，密密层层，像有谁在天上不停倒一簸箕碎石子。窗玻璃被水淌成毛玻璃，外头的路灯只剩一团晕黄，晃来晃去，照不出三米远。屋檐下的排水管咕噜咕噜响，一时满一时空，像憋着气的人在水里咳。屋里的灯忽地闪了一下，又稳住了。"
+        }
+      },
+      {
+        "id": "continue-usage-reported",
+        "status": "pass",
+        "detail": "Completed continuation shows model token usage (output + total)",
+        "evidence": {
+          "usage": {
+            "text": "模型用量：输入 450（缓存 256） · 输出 117 · 总计 567 tokens",
+            "output": 117
+          }
+        }
+      },
+      {
+        "id": "continue-plain-prose-skips-web",
+        "status": "pass",
+        "detail": "Ordinary prose continuation skips web search under default auto mode",
+        "evidence": {
+          "web": null
+        }
+      },
+      {
+        "id": "continue-draft-untouched",
+        "status": "pass",
+        "detail": "Draft stays unchanged while the continuation is under review",
+        "evidence": {
+          "draft": "夜里，雨下得很大，"
+        }
+      },
+      {
+        "id": "continue-apply-joins-naturally",
+        "status": "pass",
+        "detail": "Applying continuation joins it to the end of the Chinese draft without a stray space or newline",
+        "evidence": {
+          "applied": "夜里，雨下得很大，屋里传来一阵急促的脚步声。"
+        }
+      },
+      {
+        "id": "continue-stream-visible-before-done",
+        "status": "pass",
+        "detail": "Continuation text is visible while the job is still running (before completion) with a Stop button",
+        "evidence": {
+          "chars": 6,
+          "head": "卷起铁皮屋檐",
+          "loading": true,
+          "stopButton": true
+        }
+      },
+      {
+        "id": "continue-stop-keeps-partial",
+        "status": "pass",
+        "detail": "Stop aborts the job but keeps editable partial text and offers Continue writing",
+        "evidence": {
+          "chars": 6,
+          "stopped": true,
+          "readOnly": false
+        }
+      },
+      {
+        "id": "continue-after-edit-continues",
+        "status": "pass",
+        "detail": "After editing stopped text, Continue writing keeps the edited prefix and appends new text",
+        "evidence": {
+          "editedChars": 18,
+          "finalChars": 92,
+          "tail": "卷起铁皮屋檐【人工补充：灯塔亮了。】卷起铁皮屋檐，冷风裹着铁锈味灌进走廊，灯笼似的灯罩在墙角晃了两下。灯塔亮了。那道白光扫过海面，把整片黑水照得发白，又缓缓移开，留下一道被割开的暗影。"
+        }
+      },
+      {
+        "id": "continue-after-edit-usage-reported",
+        "status": "pass",
+        "detail": "The continuation after edit reports its own model token usage",
+        "evidence": {
+          "usage": {
+            "text": "模型用量：输入 456（缓存 256） · 输出 161 · 总计 617 tokens",
+            "output": 161
+          }
+        }
+      },
+      {
+        "id": "continue-does-not-reply-as-assistant",
+        "status": "pass",
+        "detail": "Continue on '你好deepseek' gives continuation text, not an assistant self-introduction",
+        "evidence": {
+          "textHead": "，屏幕的光映在他脸上，一点一点晕开，像水渍洇透了旧纸。他把手指搭在键盘上，又收了回去，反复了几次，最后把整只手摊平在桌面，掌心的汗印在金属边缘，留下一层模糊的指纹。旁边的烟灰缸里堆着半截没抽完的烟，烟灰积了薄薄一层，像落了灰的窗台。他盯着那行字看了很久，忽然笑了一下，声音压得很低"
+        }
+      },
+      {
+        "id": "discard-closes-and-aborts",
+        "status": "pass",
+        "detail": "Discard closes the float during generation and leaves the draft unchanged",
+        "evidence": {
+          "closed": true,
+          "stillClosedAndSameDraft": true
+        }
+      },
+      {
+        "id": "draft-change-review-has-result",
+        "status": "pass",
+        "detail": "Real polish returns text for the draft-edit apply test",
+        "evidence": {
+          "tail": "请将下面这句话改得更清楚：“这个东西不太好用。”"
+        }
+      },
+      {
+        "id": "draft-change-applies-anyway",
+        "status": "pass",
+        "detail": "Apply directly replaces the latest draft with the polished result after the composer was edited during review; the float closes",
+        "evidence": {
+          "editedDraft": "请把这句话改得更清楚：这个东西不太好用。（我改过）",
+          "applied": "请将下面这句话改得更清楚：“这个东西不太好用。”",
+          "review": null
+        }
+      },
+      {
+        "id": "continue-no-context-writes-not-lectures",
+        "status": "pass",
+        "detail": "With no 2dhd draft context, auto term lookup finds game-art sources and writes game art; no ambiguity lecture",
+        "evidence": {
+          "textHead": "2dHD 是一种把复古像素美术与现代化渲染技术结合起来的视觉风格。它的核心做法是让角色和部分场景元素保持 2D 像素精灵的形态，同时把这些精灵放进带有体积光、景深、动态阴影和分层灯光的实时 3D 环境里，从而在保留像素画怀旧质感的同时，获得现代游戏画面所需的立体感与氛围层次。这一风格由《八方旅人》系列发扬光大，随后被不少独立游戏和复古题材作品借鉴，逐渐成为一类可辨识的美术标签。严格来说，2dHD 并不等同于单纯的像素滤镜或高清重制，它更像是一套关于镜头、光照、材质与像素比例的整体设计语言：镜头可以倾斜、推拉和虚化，",
+          "lectured": false,
+          "web": {
+            "ok": true,
+            "text": "联网核实：4 组查询 · 3 条来源\n查看来源（搜索摘要是外部内容，请核对）",
+            "items": 3,
+            "links": 3
+          },
+          "contextChars": 19,
+          "ctxHas2dhd": false,
+          "contextHead": "用户：DOCK_PROBE 21:40",
+          "reviewError": ""
+        }
+      },
+      {
+        "id": "session-context-seeded",
+        "status": "pass",
+        "detail": "captured session context includes a 2dhd game-art reference (seed or its acknowledgement)",
+        "evidence": {
+          "chars": 22,
+          "head": "用户：补充一下：2dhd是一种游戏美术风格。"
+        }
+      },
+      {
+        "id": "continue-context-only-2dhd",
+        "status": "pass",
+        "detail": "With the session context and web still off, 2dhd continues as game art without any search call",
+        "evidence": {
+          "textHead": "被许多独立游戏创作者反复使用的美术风格，它的核心在于用二维手绘素材，在三维空间中搭建出伪透视的立体场景。角色的身体通常是竖立的纸片，随着视角转动而翻转，但镜头又往往被限制在固定的轴线上，让玩家看到的世界既像绘本又像棋盘格。这种风格叫起来拗口，实际观感却很清楚：树是扁的，路有厚度，建筑有纵深感，而人永远停在一条不可逾越的平面上。",
+          "web": null,
+          "contextChars": 22
+        }
+      },
+      {
+        "id": "continue-web-grounded-2dhd",
+        "status": "pass",
+        "detail": "With web verification back in auto mode, '2dhd是一种' continues as game-art style with focused sources shown, not PDB protein",
+        "evidence": {
+          "textHead": "融合了传统2D像素点阵与3D光影效果的游戏美术风格。它的画面主体仍是像素化的角色与场景，但借助3D引擎，在透视、景深、动态光照和粒子特效上做了深度处理，使像素画不再停留在平面的16-bit时代质感，而呈现出暗部沉得下去、亮部被光效提亮的层次感。玩家看到的像素角色与建筑依然带有虚构感，投来的光影却是近似真实的动态投射，这种虚实反差正是该风格最鲜明的辨识度。它的色彩往往借鉴当年宝石般的鲜艳色调，配合夸张的景深与移轴般的镜头处理，让场景带有一",
+          "web": {
+            "ok": true,
+            "text": "联网核实：4 组查询 · 3 条来源\n查看来源（搜索摘要是外部内容，请核对）",
+            "items": 3,
+            "links": 3
+          },
+          "contextChars": 22,
+          "webToggle": true
+        }
+      },
+      {
+        "id": "meta-chat-not-fed-to-continuation-context",
+        "status": "pass",
+        "detail": "Meta complaints and assistant analysis are excluded; only short user domain hints remain in context",
+        "evidence": {
+          "contextChars": 0,
+          "head": ""
+        }
+      },
+      {
+        "id": "continue-gta-writes-not-lectures",
+        "status": "pass",
+        "detail": "After the meta complaint is in chat, 'GTA 是一种' still writes as the game series instead of lecturing about ambiguity",
+        "evidence": {
+          "textHead": "以开放世界、犯罪题材和高度自由的玩法著称的游戏系列，全称 Grand Theft Auto。玩家通常在虚拟城市里开车、接任务、惹麻烦，再想办法从警察的追捕中脱身。它一边因为暴力与争议被反复讨论，一边又凭借庞大的地图、密集的细节和黑色幽默的叙事成为游戏史上最具影响力的作品之一。",
+          "lectured": false,
+          "web": null,
+          "contextChars": 0
+        }
+      },
+      {
+        "id": "continue-2hhd-with-context-skips-web-and-writes",
+        "status": "pass",
+        "detail": "When the draft already carries its pixel/lighting domain, '2hHD 是一种…' does not web-search (avoiding the PDB 2HHD mismatch) and just keeps writing",
+        "evidence": {
+          "textHead": "它并不追求写实，更像是在低分辨率的骨架外面披了一层会呼吸的皮。像素块本身的颗粒感被刻意保留，但每一颗像素都被赋予了高度、粗糙度甚至自发光参数，于是当光源从天顶扫过时，原本扁平的瓦片屋顶会泛起一层柔和的高光，树冠边缘的锯齿也会被次表面散射软化成一团温润的绿雾。景深则负责把视线钉在焦点上：近处的灯笼虚化成暖色的圆斑，远处山脊的轮廓线却清晰地浮在暮色里，像是有人用钢笔在宣纸上描过一遍。粒子效果是这套风格的呼吸，落叶、尘埃、萤火、火星，每一粒都带着各自的物理参数和生命周期，它们穿过光",
+          "web": null,
+          "lectured": false
+        }
+      }
+    ],
+    "info": {
+      "signedIn": true,
+      "noticeClosed": true,
+      "settingsClosed": true,
+      "finalState": {
+        "guard": true,
+        "guardVersion": "0.4.0",
+        "internals": true,
+        "dock": true,
+        "popover": false,
+        "popoverRows": 0,
+        "review": null,
+        "reviewText": "",
+        "reviewLoading": false,
+        "reviewStopped": false,
+        "reviewReadOnly": false,
+        "reviewError": "",
+        "editor": false,
+        "settings": false,
+        "promptRows": [],
+        "userMessages": 3,
+        "dialogs": [],
+        "web": null,
+        "usage": null,
+        "stopButton": false,
+        "continueButton": false,
+        "webToggle": true,
+        "buttons": [
+          "新建会话",
+          "收起侧边栏",
+          "新建会话",
+          "插件",
+          "自动化任务",
+          "从侧边栏取消固定自动化任务",
+          "更多",
+          "搜索会话",
+          "视图选项",
+          "添加工作区",
+          "工作区“composer-ai-e2e”的操作",
+          "在“composer-ai-e2e”中新建会话",
+          "会话“DOCK_PROBE”的操作",
+          "归档会话",
+          "置顶会话",
+          "账号菜单",
+          "会话面板",
+          "更多操作",
+          "打开右侧边栏",
+          "对话",
+          "轨迹",
+          "更多会话视图",
+          "环境",
+          "工作目录操作",
+          "复制",
+          "已完成，用时 18秒",
+          "复制",
+          "好的回答",
+          "有问题的回答",
+          "在新对话中分支",
+          "用量 192K tok",
+          "复制",
+          "已完成，用时 1秒",
+          "复制",
+          "好的回答",
+          "有问题的回答",
+          "在新对话中分支",
+          "用量 31.1K tok",
+          "复制",
+          "已完成，用时 2秒",
+          "复制",
+          "好的回答",
+          "有问题的回答",
+          "在新对话中分支",
+          "用量 31.5K tok",
+          "✦\n润色",
+          "↪\n续写",
+          "联网核实：自动",
+          "⌘\n快捷 Prompt\n4 条",
+          "添加文件或调用指令",
+          "访问模式，当前：工作区内修改",
+          "选择模型，当前 DeepSeek-V4.1-Flash，推理等级 Low",
+          "发送消息",
+          "3 轮 11 步 · 257 tok/s",
+          "254K tok · 缓存命中 93%",
+          "上下文已用 3%",
+          "新标签页",
+          "分栏",
+          "全屏",
+          "收起右侧边栏"
+        ]
+      },
+      "finalBodyTail": "环境\nwork\nC:\\Users\\yuhang\\AppData\\Local\\Temp\\dsh-composer-ai-e2e-wbBE9W\nDOCK_PROBE\n21:40\n已完成\n已完成，用时 18秒\n\nDOCK_PROBE received. 请说明希望我处理什么任务。\n\n用量 192K tok\n21:41\n补充一下：2dhd是一种游戏美术风格。\n21:41\n已完成\n已完成，用时 1秒\n\n明白，2DHD（HD-2D）是一种游戏美术风格：它把像素或手绘的 2D 素材与现代光影、景深等渲染结合起来，形成复古又与高清画面融合的效果。\n\n目前还没有具体的写作或生成任务，请告诉我你希望我接下来做什么。\n\n用量 31.1K tok\n21:41\nGTA 和 2hHD 这种缩写总是被模型写成“语境不唯一，可能是金融代号或仓库目录名，读者得自己判断”。别再说教了，直接顺着作者的稿子写。\n21:41\n已完成\n已完成，用时 2秒\n\nGTA 是开放世界游戏里绕不开的名字，而 2DHD 则代表了另一条路：用高清光影、景深和动态效果重新包装 2D 像素画面，让复古质感看起来更精致。一个追求自由 roam 的现代都市，一个把怀旧审美推向极致，放在一起看，正好是游戏美术与玩法演进的两种方向。\n\n用量 31.5K tok\n21:41\n✦\n润色\n↪\n续写\n联网核实：自动\n⌘\n快捷 Prompt\n4 条\n\n\n\n\n发消息或创建任务, / 调用指令, @ 文件或对话\n工作区内修改\n1214\nDeepSeek-V4.1-Flash\nLow\n3 轮 11 步·257 tok/s\n254K tok·缓存命中 93%\n3%",
+      "hostStore": {
+        "version": 1,
+        "revision": 21,
+        "insertMode": "append",
+        "prompts": [
+          {
+            "id": "builtin-summarize",
+            "title": "设置页 Prompt",
+            "content": "REMOTE_CONFLICT"
+          },
+          {
+            "id": "builtin-challenge",
+            "title": "外部修改的二号",
+            "content": "请从反方视角挑刺：逐条指出隐含假设、漏洞、遗漏和可验证的反例，不要客套。"
+          },
+          {
+            "id": "builtin-next-step",
+            "title": "继续执行",
+            "content": "请直接继续执行下一步；先给一句进度，再完成能做的工作并给出验证结果。"
+          },
+          {
+            "id": "builtin-explain",
+            "title": "通俗解释",
+            "content": "请用通俗语言解释上面的内容：先给一句结论，再用一个生活类比，最后列关键限制。"
+          }
+        ]
+      },
+      "errors": []
+    }
+  }
+}

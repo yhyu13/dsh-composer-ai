@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-23T14:08:37.631Z",
+  "root": "dsh-composer-ai",
+  "fileCount": 32,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 72,
+      "sha256": "aa34d31c247d3ee5c3a8ea92da5fee10a71daaa6bcec9c19958f7f075963541c"
+    },
+    {
+      "path": "cordis.patch.yml",
+      "bytes": 148,
+      "sha256": "882460c296effc3c7d9eef812283123801cba2818a3585fea3ccb785eeacabb0"
+    },
+    {
+      "path": "docs/L3-REVIEW.md",
+      "bytes": 26564,
+      "sha256": "5af33952329040adb297f62f9d5eb8be9a95f86e27aa01b1eb5bc690af7df674"
+    },
+    {
+      "path": "docs/prompt-pro-brief-v0.1.1.md",
+      "bytes": 5420,
+      "sha256": "adda909af66ecd97be257937e42c0ec6936bbe16982ac7790923597fc1c1c1d7"
+    },
+    {
+      "path": "evidence/e2e/dsh-e2e.json",
+      "bytes": 74915,
+      "sha256": "62970226df9acdc5040d0c0cac57da92293e42398102c03f7ba1fa78a1e983cf"
+    },
+    {
+      "path": "evidence/e2e/screenshots/01-dock.png",
+      "bytes": 63761,
+      "sha256": "494dec9a81c327bc9fd388adc27a2ac107281f42b7a45d9971cc70a016e8bc2d"
+    },
+    {
+      "path": "evidence/e2e/screenshots/02-quick-prompts.png",
+      "bytes": 107989,
+      "sha256": "e898f4a62e096c5388e25bb2a1597c8fd5da51870f60c4b33d9cacbbc6e1108c"
+    },
+    {
+      "path": "evidence/e2e/screenshots/03-session-editor.png",
+      "bytes": 116635,
+      "sha256": "79f028c3ad181c206acf50696b67a79971ae5906129fb38b6fe74e1229c92af1"
+    },
+    {
+      "path": "evidence/e2e/screenshots/04-settings.png",
+      "bytes": 101973,
+      "sha256": "759331bb5bd8003cf0ab3dd01c5f43c7dfe636e095db58e4d361b1d615ea8d59"
+    },
+    {
+      "path": "evidence/e2e/screenshots/05-polish-review.png",
+      "bytes": 110755,
+      "sha256": "09d013da79009e6244ae98377947d5a4ecd517e8b247a346064e04a601595aee"
+    },
+    {
+      "path": "evidence/e2e/screenshots/06-after-apply.png",
+      "bytes": 61476,
+      "sha256": "3953e103ec919eb0161c3e33d437f1911a7ce5bcaae1f965f230aa1ce63557f4"
+    },
+    {
+      "path": "evidence/e2e/screenshots/07-conflict-guard.png",
+      "bytes": 83513,
+      "sha256": "5964b9c93b79b9306203e32ae74a960472d45eefaea21fa3623638da2bbb828e"
+    },
+    {
+      "path": "evidence/e2e/screenshots/07-draft-change-applied.png",
+      "bytes": 60891,
+      "sha256": "2de35978af8ae7b7bfc5187c8a8d95cd54616477b95d3cf0d511bf2dac49b3c2"
+    },
+    {
+      "path": "evidence/e2e/screenshots/99-fatal.png",
+      "bytes": 56294,
+      "sha256": "df9b6f1c7cbc257398d372370d6991da21f06734bf0442c97ff9af70c20a8d73"
+    },
+    {
+      "path": "evidence/live-desktop-v0.1.2.json",
+      "bytes": 971,
+      "sha256": "bfa7f220d8cfc9d1f90dd6ccfa7d92a04df90bad4f7103e0d6f4b281fd5e4856"
+    },
+    {
+      "path": "evidence/live-desktop-v0.2.0.json",
+      "bytes": 1223,
+      "sha256": "806817242dea279e41102d0e2f5493f47e5628d69ecc8c14f12986635bf780a0"
+    },
+    {
+      "path": "evidence/live-desktop-v0.3.0.json",
+      "bytes": 1231,
+      "sha256": "9740d66b0950cb104674bbd5a4873bb8eb559fbfc96b8c6bbfc4012d79dbf19d"
+    },
+    {
+      "path": "evidence/live-desktop-v0.4.0.json",
+      "bytes": 1654,
+      "sha256": "964fe18c596a3481cda7e2ed7f7dacb9454526048748264dd79f44e19b4398b6"
+    },
+    {
+      "path": "evidence/live-desktop-v0.5.0.json",
+      "bytes": 2139,
+      "sha256": "41f605bfdc4286ceeb8c1957882d5b3da4dae88e263ca8522dfc773c48e7b6d1"
+    },
+    {
+      "path": "evidence/live-desktop.json",
+      "bytes": 1897,
+      "sha256": "0d049ecfe624a69c563273da6f60b6324810c05b36f6f654ee5e8ad0b757ab00"
+    },
+    {
+      "path": "evidence/verify-report.json",
+      "bytes": 3943,
+      "sha256": "90915fb2ba79182efc4c3a9ada463b51c78dcd7b3ec09f14975ec9302c7c90c5"
+    },
+    {
+      "path": "evidence/wide-3440-geometry.json",
+      "bytes": 995,
+      "sha256": "8471e167961214454b91dfbecf6709c94144af7a1be695696265138840dc5769"
+    },
+    {
+      "path": "lib/client.js",
+      "bytes": 83673,
+      "sha256": "0a76d1fe34b4b7c7c115f10d7e3a3b49b75b210c831ff0db443a2acb7628ba82"
+    },
+    {
+      "path": "lib/index.js",
+      "bytes": 48679,
+      "sha256": "3033e1159b3f836d2d174a2e3f6c5e866e1f73e3bf9190b4b2dd55bb6cac5182"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1149,
+      "sha256": "f98b10a25ce2c3761bf355cdc87ed5f02e1260435267316e5f7b52d59b848bfe"
+    },
+    {
+      "path": "README.md",
+      "bytes": 21989,
+      "sha256": "f38777279b3756abd995860a30821b601940b88cb6955482c87020ac876a15dd"
+    },
+    {
+      "path": "scripts/install.mjs",
+      "bytes": 4242,
+      "sha256": "a3a0ca17a35288909e50c36c3ef2a9abf6ccf805033225f38349e866425434f2"
+    },
+    {
+      "path": "scripts/verify.mjs",
+      "bytes": 9124,
+      "sha256": "90fa97261f84923d2b95699e56b7e733609c819357ba014b732c93164a4ac726"
+    },
+    {
+      "path": "test/client.test.mjs",
+      "bytes": 12642,
+      "sha256": "4c48a65bd7a767f3988e0434475d5ec5fe6bff353eca9743d184b1891b00eeb1"
+    },
+    {
+      "path": "test/host.test.mjs",
+      "bytes": 32535,
+      "sha256": "6be910624026801546b6c802c1337f5109cd2e0fc6fa3ad7f379bbfd6ba2818d"
+    },
+    {
+      "path": "test/isolated_dsh_e2e.mjs",
+      "bytes": 9985,
+      "sha256": "a2786acdc1692f55e57688df48758bac0dcfb4ad4a21dd820b725e1ef89dd21c"
+    },
+    {
+      "path": "test/ui_e2e.py",
+      "bytes": 53685,
+      "sha256": "3cd5d5c9335ef0a4d805e686f508c89451b49ae4c3df7751057f19f5e1c5f620"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "checkedAtLocal": "2026-12-23T18:14:20+08:00",
+  "environment": "isolated real DSH 0.3.0-rc.4, viewport 3440x1402",
+  "before": {
+    "version": "0.1.1",
+    "dock": {
+      "left": 280,
+      "right": 3433,
+      "width": 3153,
+      "maxWidth": "none"
+    },
+    "card": {
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "maxWidth": "912px"
+    }
+  },
+  "after": {
+    "version": "0.1.2",
+    "dock": {
+      "tag": "DIV",
+      "cls": "dsh-cai-dock",
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "maxWidth": "912px",
+      "widthCss": "912px",
+      "marginLeft": "1120.5px",
+      "marginRight": "1120.5px",
+      "display": "flex",
+      "paddingLeft": "2px",
+      "paddingRight": "2px",
+      "alignSelf": "auto"
+    },
+    "card": {
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "maxWidth": "912px"
+    }
+  },
+  "conclusion": "after dock matches composer card exactly: width 912, left 1400.5, right 2312.5"
+}

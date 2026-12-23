@@ -1,0 +1,40 @@
+{
+  "checkedAtLocal": "2026-12-23T20:04:29.736209+08:00",
+  "source": "live desktop host page served at http://127.0.0.1:53789/ (authenticated via token from auto-restart log; token not stored)",
+  "page": {
+    "version": "0.2.0",
+    "guard": true,
+    "dockCount": 1,
+    "dock": {
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "top": 714.9
+    },
+    "card": {
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "top": 756.9
+    },
+    "cardClass": "GRgSLq_card",
+    "spacerCount": 0,
+    "gap": 6,
+    "composer": "",
+    "review": null,
+    "matchesCard": true
+  },
+  "restart": {
+    "hostPid": 69784,
+    "bootId": "bd1d144b-3fb9-41b6-9f9f-4f625fba2ce4",
+    "requestId": "req-22d55f34-b1a6-454c-9dde-0508ec291ab8",
+    "requestStatus": "completed",
+    "registry": {
+      "id": "res-27cf285e-4054-4526-a28d-f46285186a74",
+      "status": "resumed",
+      "resumedAt": 1798027452670,
+      "error": null
+    }
+  },
+  "verificationScope": "Live desktop host page read-only check of version/width/guard; real web-search+session-context interaction was verified in isolated real-DSH E2E 41/41, not re-run in this agent turn to avoid same-turn model-stream contention."
+}
