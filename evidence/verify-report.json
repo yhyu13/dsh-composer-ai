@@ -1,0 +1,106 @@
+{
+  "mode": "normal",
+  "ok": true,
+  "generatedAt": "2026-12-23T13:42:34.683Z",
+  "checks": [
+    {
+      "id": "syntax-check",
+      "status": "pass",
+      "detail": "node --check lib/index.js && node --check lib/client.js",
+      "evidence": {
+        "exitCode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "id": "unit-tests",
+      "status": "pass",
+      "detail": "host + client Node tests",
+      "evidence": {
+        "exitCode": 0,
+        "passed": 35,
+        "failed": 0,
+        "tail": "/generate, rate limit, conflict, and sanitized failures\nok 31 - createRpcHandler supports get/save/generate, rate limit, conflict, and sanitized failures\n  ---\n  duration_ms: 78.606\n  type: 'test'\n  ...\n# Subtest: createRpcHandler caps concurrent generations and rejects excess calls without invoking the model\nok 32 - createRpcHandler caps concurrent generations and rejects excess calls without invoking the model\n  ---\n  duration_ms: 28.5041\n  type: 'test'\n  ...\n# Subtest: generateWriting reports streamed text and token usage chunks\nok 33 - generateWriting reports streamed text and token usage chunks\n  ---\n  duration_ms: 0.4703\n  type: 'test'\n  ...\n# Subtest: writing/start streams progress, returns web and usage, and cancel keeps partial text\nok 34 - writing/start streams progress, returns web and usage, and cancel keeps partial text\n  ---\n  duration_ms: 76.3933\n  type: 'test'\n  ...\n# Subtest: apply registers one authenticated RPC channel and is effect-owned\nok 35 - apply registers one authenticated RPC channel and is effect-owned\n  ---\n  duration_ms: 0.3564\n  type: 'test'\n  ...\n1..35\n# tests 35\n# suites 0\n# pass 35\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 896.7059\n"
+      }
+    },
+    {
+      "id": "implementation-markers",
+      "status": "pass",
+      "detail": "hardening and UI markers are present in the shipped plugin files",
+      "evidence": {
+        "revisionGuard": true,
+        "ownerOnlyStore": true,
+        "boundedGeneration": true,
+        "windowsAcl": true,
+        "clientRpc": true,
+        "threeWayMerge": true,
+        "officialSlots": true,
+        "reviewUi": true,
+        "promptRefactor": true,
+        "directApply": true,
+        "dockWidth": true,
+        "webGrounding": true,
+        "sessionContext": true,
+        "webUi": true,
+        "streamingJobs": true,
+        "streamingUi": true,
+        "autoWebLookup": true,
+        "noHedgePrompts": true,
+        "contextFiltering": true,
+        "draftContextGating": true,
+        "zeroRuntimeDeps": true
+      }
+    },
+    {
+      "id": "e2e-evidence-present",
+      "status": "pass",
+      "detail": "recorded isolated real-DSH run reports ok",
+      "evidence": {
+        "startedAt": "2026-12-23T13:40:36.139Z",
+        "finishedAt": "2026-12-23T13:41:51.186Z",
+        "host": "http://127.0.0.1:54224/?token=[REDACTED]"
+      }
+    },
+    {
+      "id": "e2e-check-count",
+      "status": "pass",
+      "detail": "at least 53 UI checks passed and none failed",
+      "evidence": {
+        "count": 53,
+        "failed": []
+      }
+    },
+    {
+      "id": "e2e-required-cases",
+      "status": "pass",
+      "detail": "required security and interaction cases are all present",
+      "evidence": {
+        "missing": []
+      }
+    },
+    {
+      "id": "e2e-final-state",
+      "status": "pass",
+      "detail": "plugin guard/dock remain healthy at the end and no page errors were recorded",
+      "evidence": {
+        "finalState": {
+          "guard": true,
+          "dock": true,
+          "review": null,
+          "settings": false
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "e2e-host-store",
+      "status": "pass",
+      "detail": "the final host-owned prompt store was read back after UI saves and merge recovery",
+      "evidence": {
+        "revision": 21,
+        "firstTitle": "设置页 Prompt"
+      }
+    }
+  ],
+  "failed": []
+}

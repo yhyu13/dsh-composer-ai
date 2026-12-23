@@ -1,0 +1,63 @@
+{
+  "checkedAtLocal": "2026-12-23T21:34:01.560612+08:00",
+  "source": "live desktop host page served at http://127.0.0.1:52703/ (authenticated via token from auto-restart log; token not stored)",
+  "page": {
+    "version": "0.4.0",
+    "guard": true,
+    "dockCount": 1,
+    "dock": {
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "top": 714.9
+    },
+    "card": {
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "top": 756.9
+    },
+    "cardClass": "GRgSLq_card",
+    "spacerCount": 0,
+    "gap": 118,
+    "composer": "",
+    "review": null,
+    "matchesCard": true
+  },
+  "restart": {
+    "hostPid": 105892,
+    "bootId": "40467e6f-4375-4dec-80ec-894e18e66daa",
+    "requestId": "req-2c07b9ff-fac0-432b-8403-0293abe3741f",
+    "requestStatus": "completed",
+    "registry": {
+      "id": "res-3fad4038-a523-4011-9b3b-0e7b83325369",
+      "status": "resumed",
+      "resumedAt": 1798032809431,
+      "error": null
+    }
+  },
+  "toolbarGaps": {
+    "continueRect": {
+      "left": 393.40625,
+      "right": 454.765625,
+      "top": 730,
+      "bottom": 758
+    },
+    "webRect": {
+      "left": 460.765625,
+      "right": 566.765625,
+      "top": 730,
+      "bottom": 758
+    },
+    "quickRect": {
+      "left": 572.765625,
+      "right": 708.796875,
+      "top": 730,
+      "bottom": 758
+    },
+    "gapContinueToWeb": 6,
+    "gapWebToQuick": 6,
+    "spacer": false
+  },
+  "probeNotes": "The legacy gap=118 field measures continue → Quick Prompt while skipping the new web-toggle button in between; the E2E dock-controls-grouped check measures continue→web-toggle=6 and web-toggle→Quick Prompt=6."
+}

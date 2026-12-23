@@ -1,0 +1,4 @@
+# dsh-composer-ai: AI writing review and global quick prompts for the DSH composer.
+- insert:
+    - id: dsh-composer-ai
+      name: dsh-composer-ai

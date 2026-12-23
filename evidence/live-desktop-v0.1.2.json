@@ -1,0 +1,39 @@
+{
+  "checkedAtLocal": "2026-12-23T18:15:04.826148+08:00",
+  "source": "live desktop host page served at http://127.0.0.1:52884/ (authenticated via token from auto-restart log; token not stored)",
+  "page": {
+    "version": "0.1.2",
+    "guard": true,
+    "dockCount": 1,
+    "dock": {
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "top": 715.1
+    },
+    "card": {
+      "left": 1400.5,
+      "right": 2312.5,
+      "width": 912,
+      "top": 757.1
+    },
+    "cardClass": "GRgSLq_card",
+    "spacerCount": 0,
+    "gap": 6,
+    "composer": "",
+    "review": null,
+    "matchesCard": true
+  },
+  "restart": {
+    "hostPid": 17612,
+    "bootId": "66b309d6-d20c-4fc1-a615-d1b951c6a187",
+    "requestId": "req-87edc397-86d9-4cbd-ba9e-8d75420306e7",
+    "requestStatus": "completed",
+    "registry": {
+      "id": "res-be18c7fd-f634-4216-8d28-b07c69175833",
+      "status": "resumed",
+      "resumedAt": 1798020891918,
+      "error": null
+    }
+  }
+}
